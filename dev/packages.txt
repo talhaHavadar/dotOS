@@ -12,6 +12,7 @@ openssh-server
 uidmap
 socat
 passt
+pinentry-gnome3
 
 # Hardware firmware
 firmware-amd-graphics
